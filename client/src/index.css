@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #13222C; outline-offset: 2px; }
